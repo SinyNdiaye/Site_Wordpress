@@ -1,0 +1,234 @@
+/* Styles personnalisés pour la boutique */
+
+/* Masquer la barre d'administration */
+#wpadminbar {
+    display: none !important;
+}
+
+body.no-admin-bar {
+    margin-top: 0 !important;
+}
+
+/* Styles pour le mini-panier */
+.mini-cart-dropdown {
+    font-family: 'Lato', sans-serif;
+}
+
+.cart-items {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    gap: 10px;
+}
+
+.cart-item:last-child {
+    border-bottom: none;
+}
+
+.cart-item img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.item-details {
+    flex: 1;
+}
+
+.item-details h4 {
+    margin: 0 0 5px 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.item-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 5px 0;
+}
+
+.item-controls button {
+    width: 25px;
+    height: 25px;
+    border: 1px solid #ddd;
+    background: #f9f9f9;
+    border-radius: 3px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.item-controls button:hover {
+    background: #375944;
+    color: white;
+    border-color: #375944;
+}
+
+.item-controls span {
+    min-width: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.item-price {
+    font-weight: bold;
+    color: #375944;
+    font-size: 14px;
+}
+
+.remove-item {
+    width: 30px;
+    height: 30px;
+    border: none;
+    background: #ff4757;
+    color: white;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.remove-item:hover {
+    background: #ff3742;
+}
+
+.cart-total {
+    padding: 15px 0 10px 0;
+    text-align: center;
+    font-size: 16px;
+    color: #375944;
+}
+
+.cart-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.cart-actions button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: #375944;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #557662;
+}
+
+.btn-secondary {
+    background: #e2dacf;
+    color: #375944;
+}
+
+.btn-secondary:hover {
+    background: #d4c5b9;
+}
+
+/* Styles pour les filtres de produits */
+.product-filters {
+    animation: fadeIn 0.5s ease;
+}
+
+.filter-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(55, 89, 68, 0.2);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Compteur du panier */
+.header-cart-count {
+    animation: bounceIn 0.3s ease;
+}
+
+@keyframes bounceIn {
+    0% { transform: scale(0.5); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+/* Message de confirmation */
+.cart-message {
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    animation: slideInRight 0.3s ease;
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Styles pour les produits lors du filtrage */
+.product-item, .product, li.product {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Amélioration des boutons "Ajouter au panier" */
+.add_to_cart_button {
+    transition: all 0.3s ease;
+}
+
+.add_to_cart_button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(55, 89, 68, 0.2);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .mini-cart-dropdown {
+        width: 280px;
+        right: -50px;
+    }
+    
+    .product-filters {
+        padding: 15px;
+    }
+    
+    .filter-btn {
+        margin: 5px;
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+    
+    .cart-actions {
+        flex-direction: column;
+    }
+}
